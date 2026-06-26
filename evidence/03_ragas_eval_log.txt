@@ -1,0 +1,144 @@
+============================================================
+  Bước 3: RAGAS Evaluation
+============================================================
+✅ Config OK  |  Provider: OPENAI  |  Project: day22-lab
+🔨 Đang tạo FAISS index từ 107 chunks ...
+✅ FAISS vectorstore đã sẵn sàng.
+
+🚀 Đang chạy 50 câu hỏi với prompt v1 ...
+  [01/50] What are the three main types of machine learning?
+  [02/50] What is overfitting in machine learning?
+  [03/50] Explain the bias-variance tradeoff.
+  [04/50] How does regularization prevent overfitting?
+  [05/50] What is cross-validation?
+  [06/50] What is backpropagation?
+  [07/50] What are Convolutional Neural Networks primarily used for?
+  [08/50] How do LSTM networks address the vanishing gradient problem?
+  [09/50] What activation functions are commonly used in neural networ
+  [10/50] What is the role of pooling layers in CNNs?
+  [11/50] What is the transformer architecture?
+  [12/50] What are word embeddings?
+  [13/50] What is transfer learning in NLP?
+  [14/50] How does BERT handle language understanding?
+  [15/50] What is self-attention in transformers?
+  [16/50] What is GPT and how is it trained?
+  [17/50] What is instruction tuning?
+  [18/50] What is RLHF?
+  [19/50] What is chain-of-thought prompting?
+  [20/50] What is the context length of GPT-4?
+  [21/50] What is Retrieval-Augmented Generation?
+  [22/50] What are the main components of a RAG pipeline?
+  [23/50] What is dense retrieval?
+  [24/50] Why is chunking strategy important in RAG?
+  [25/50] What advanced RAG techniques exist beyond basic retrieval?
+  [26/50] What are vector databases used for?
+  [27/50] What is FAISS?
+  [28/50] How do text embeddings capture semantic meaning?
+  [29/50] What is HNSW?
+  [30/50] What is hybrid search in vector databases?
+  [31/50] What is LangChain?
+  [32/50] What is LangChain Expression Language (LCEL)?
+  [33/50] What is LangGraph?
+  [34/50] What memory types does LangChain support?
+  [35/50] What are LangChain retrievers?
+  [36/50] What is LangSmith?
+  [37/50] What information do LangSmith traces capture?
+  [38/50] What is the LangSmith Prompt Hub?
+  [39/50] How does LangSmith help monitor production LLM applications?
+  [40/50] What are LangSmith datasets used for?
+  [41/50] What is RAGAS?
+  [42/50] How does RAGAS compute faithfulness?
+  [43/50] What is answer relevancy in RAGAS?
+  [44/50] What is context recall in RAGAS?
+  [45/50] What inputs does RAGAS evaluation require?
+  [46/50] What is Guardrails AI?
+  [47/50] What is PII and why is it important to detect in LLM respons
+  [48/50] What does structured output validation ensure?
+  [49/50] What is Constitutional AI?
+  [50/50] What are common AI safety concerns with LLMs?
+
+🚀 Đang chạy 50 câu hỏi với prompt v2 ...
+  [01/50] What are the three main types of machine learning?
+  [02/50] What is overfitting in machine learning?
+  [03/50] Explain the bias-variance tradeoff.
+  [04/50] How does regularization prevent overfitting?
+  [05/50] What is cross-validation?
+  [06/50] What is backpropagation?
+  [07/50] What are Convolutional Neural Networks primarily used for?
+  [08/50] How do LSTM networks address the vanishing gradient problem?
+  [09/50] What activation functions are commonly used in neural networ
+  [10/50] What is the role of pooling layers in CNNs?
+  [11/50] What is the transformer architecture?
+  [12/50] What are word embeddings?
+  [13/50] What is transfer learning in NLP?
+  [14/50] How does BERT handle language understanding?
+  [15/50] What is self-attention in transformers?
+  [16/50] What is GPT and how is it trained?
+  [17/50] What is instruction tuning?
+  [18/50] What is RLHF?
+  [19/50] What is chain-of-thought prompting?
+  [20/50] What is the context length of GPT-4?
+  [21/50] What is Retrieval-Augmented Generation?
+  [22/50] What are the main components of a RAG pipeline?
+  [23/50] What is dense retrieval?
+  [24/50] Why is chunking strategy important in RAG?
+  [25/50] What advanced RAG techniques exist beyond basic retrieval?
+  [26/50] What are vector databases used for?
+  [27/50] What is FAISS?
+  [28/50] How do text embeddings capture semantic meaning?
+  [29/50] What is HNSW?
+  [30/50] What is hybrid search in vector databases?
+  [31/50] What is LangChain?
+  [32/50] What is LangChain Expression Language (LCEL)?
+  [33/50] What is LangGraph?
+  [34/50] What memory types does LangChain support?
+  [35/50] What are LangChain retrievers?
+  [36/50] What is LangSmith?
+  [37/50] What information do LangSmith traces capture?
+  [38/50] What is the LangSmith Prompt Hub?
+  [39/50] How does LangSmith help monitor production LLM applications?
+  [40/50] What are LangSmith datasets used for?
+  [41/50] What is RAGAS?
+  [42/50] How does RAGAS compute faithfulness?
+  [43/50] What is answer relevancy in RAGAS?
+  [44/50] What is context recall in RAGAS?
+  [45/50] What inputs does RAGAS evaluation require?
+  [46/50] What is Guardrails AI?
+  [47/50] What is PII and why is it important to detect in LLM respons
+  [48/50] What does structured output validation ensure?
+  [49/50] What is Constitutional AI?
+  [50/50] What are common AI safety concerns with LLMs?
+
+📐 Đang đánh giá RAGAS cho prompt v1 ... (vui lòng chờ ~5-10 phút)
+Evaluating:   0%|          | 0/20 [00:00<?, ?it/s]LLM returned 1 generations instead of requested 3. Proceeding with 1 generations.
+Evaluating:   5%|▌         | 1/20 [00:09<02:54,  9.18s/it]Evaluating:  10%|█         | 2/20 [00:16<02:29,  8.29s/it]Evaluating:  15%|█▌        | 3/20 [00:28<02:48,  9.92s/it]Evaluating:  20%|██        | 4/20 [00:32<02:01,  7.58s/it]Evaluating:  30%|███       | 6/20 [00:35<00:59,  4.24s/it]Evaluating:  35%|███▌      | 7/20 [00:37<00:48,  3.70s/it]Evaluating:  40%|████      | 8/20 [00:50<01:14,  6.22s/it]Evaluating:  50%|█████     | 10/20 [00:55<00:46,  4.61s/it]Evaluating:  55%|█████▌    | 11/20 [01:21<01:27,  9.71s/it]Evaluating:  60%|██████    | 12/20 [01:27<01:10,  8.83s/it]Evaluating:  65%|██████▌   | 13/20 [01:30<00:51,  7.36s/it]Evaluating:  70%|███████   | 14/20 [01:40<00:48,  8.07s/it]LLM returned 1 generations instead of requested 3. Proceeding with 1 generations.
+Evaluating:  80%|████████  | 16/20 [01:46<00:23,  5.89s/it]Evaluating:  85%|████████▌ | 17/20 [01:52<00:17,  5.89s/it]Evaluating:  90%|█████████ | 18/20 [01:57<00:11,  5.70s/it]Evaluating:  95%|█████████▌| 19/20 [02:03<00:05,  5.69s/it]Evaluating: 100%|██████████| 20/20 [02:06<00:00,  4.89s/it]Evaluating: 100%|██████████| 20/20 [02:06<00:00,  6.32s/it]
+
+📊 Kết quả RAGAS — Prompt V1:
+  faithfulness                  : 0.7714
+  answer_relevancy              : 0.9358
+  context_recall                : 1.0000
+  context_precision             : 1.0000
+
+📐 Đang đánh giá RAGAS cho prompt v2 ... (vui lòng chờ ~5-10 phút)
+Evaluating:   0%|          | 0/20 [00:00<?, ?it/s]Evaluating:   5%|▌         | 1/20 [00:03<01:06,  3.50s/it]LLM returned 1 generations instead of requested 3. Proceeding with 1 generations.
+Evaluating:  10%|█         | 2/20 [00:20<03:26, 11.46s/it]Evaluating:  15%|█▌        | 3/20 [01:08<07:55, 27.98s/it]Evaluating:  20%|██        | 4/20 [01:28<06:39, 25.00s/it]Evaluating:  25%|██▌       | 5/20 [01:48<05:49, 23.29s/it]Evaluating:  30%|███       | 6/20 [02:51<08:31, 36.53s/it]Evaluating:  35%|███▌      | 7/20 [03:33<08:20, 38.50s/it]Evaluating:  40%|████      | 8/20 [04:14<07:49, 39.16s/it]Evaluating:  45%|████▌     | 9/20 [04:34<06:06, 33.32s/it]Evaluating:  50%|█████     | 10/20 [05:57<08:05, 48.53s/it]LLM returned 1 generations instead of requested 3. Proceeding with 1 generations.
+Evaluating:  55%|█████▌    | 11/20 [07:00<07:57, 53.05s/it]Evaluating:  65%|██████▌   | 13/20 [08:04<05:01, 43.09s/it]Evaluating:  75%|███████▌  | 15/20 [08:47<02:52, 34.57s/it]Evaluating:  80%|████████  | 16/20 [09:48<02:41, 40.39s/it]Evaluating:  85%|████████▌ | 17/20 [10:08<01:46, 35.54s/it]Evaluating:  90%|█████████ | 18/20 [10:50<01:14, 37.20s/it]Evaluating:  95%|█████████▌| 19/20 [11:31<00:38, 38.09s/it]Evaluating: 100%|██████████| 20/20 [12:15<00:00, 39.71s/it]Evaluating: 100%|██████████| 20/20 [12:15<00:00, 36.75s/it]
+
+📊 Kết quả RAGAS — Prompt V2:
+  faithfulness                  : 0.8517 ⭐
+  answer_relevancy              : 0.8886
+  context_recall                : 1.0000
+  context_precision             : 1.0000
+
+=================================================================
+  Metric                                V1        V2  Winner
+=================================================================
+  faithfulness                      0.7714    0.8517  ← V2
+  answer_relevancy                  0.9358    0.8886  ← V1
+  context_recall                    1.0000    1.0000  ← V2
+  context_precision                 1.0000    1.0000  ← V2
+
+✅ Đạt mục tiêu: faithfulness = 0.8517 ≥ 0.8
+💾 Đã lưu báo cáo vào /home/lnmq/code/AI/Day22-Track2-LLMops-Prompt-versioning/data/ragas_report.json
+💾 Đã lưu báo cáo vào /home/lnmq/code/AI/Day22-Track2-LLMops-Prompt-versioning/evidence/03_ragas_report.json
